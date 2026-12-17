@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="logo.png" width="300" alt="AMIR Logo">
+
 # 🌍 Freedom VPN Sub
 
 **Free, open-source, manually updated public VPN subscription list for V2Ray & compatible clients.**
