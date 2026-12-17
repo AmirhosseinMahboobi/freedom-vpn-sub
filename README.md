@@ -56,6 +56,11 @@ https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/sub.t
 > - ✅ Accessing blocked websites
 > - ✅ Testing and educational purposes
 
+> [!TIP]
+> **Node Testing**
+> - If the server list is very large, you can run a **Real Delay Test** in your client.
+> - Keep only the nodes with **green ping** that work properly on your own ISP/network, and delete the rest.
+
 ---
 
 ## 🔄 Updates
