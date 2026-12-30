@@ -2,7 +2,7 @@
 
 # 🌍 Freedom VPN Sub
 
-**Free, open-source, manually updated public VPN subscription list for V2Ray & compatible clients.**
+Free, open-source, and manually curated V2Ray/VPN subscription list for v2rayN & compatible clients — **updated every 1–3 days** (MIT Licensed).
 
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)](#)
 [![Updates](https://img.shields.io/badge/Updates-Every%201--3%20Days-blue?style=for-the-badge)](#)
