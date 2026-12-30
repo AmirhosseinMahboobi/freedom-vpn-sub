@@ -3,9 +3,9 @@
 <!-- Animated Pastel Rain Banner -->
 <img width="100%" src="https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/rain-banner.svg" alt="Freedom VPN Sub Banner" />
 
-<!-- Pastel Typing Subtitle -->
+<!-- Pastel Typing Subtitle (Fast & Full Width) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=22&pause=1200&color=C4B5FD&center=true&vCenter=true&width=650&lines=Free+%26+Open-Source+V2Ray+Subscription;Updated+Every+1-3+Days;Compatible+with+v2rayN+%26+More;MIT+Licensed+%7C+100%25+Free+Forever" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=20&duration=1500&pause=200&color=C4B5FD&center=true&vCenter=true&width=900&lines=Free+%26+Open-Source+V2Ray+Subscription;Updated+Every+1-3+Days;Compatible+with+v2rayN+%26+More;MIT+Licensed+%7C+100%25+Free+Forever" alt="Typing SVG" />
 </a>
 
 <!-- Pastel Badges -->
