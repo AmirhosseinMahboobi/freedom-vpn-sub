@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Pastel Rain Banner -->
-<img width="100%" src="https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/.github/assets/rain-banner.svg" alt="Freedom VPN Sub Banner" draggable="false" oncontextmenu="return false" style="pointer-events: none; user-select: none; -webkit-user-drag: none;" />
+<img width="100%" src="https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/.github/assets/rain-banner.svg" alt="Freedom VPN Sub Banner" />
 
 <!-- Pastel Typing Subtitle (Fast & Full Width) -->
 <a href="https://git.io/typing-svg">
