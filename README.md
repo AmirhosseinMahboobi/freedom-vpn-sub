@@ -3,9 +3,9 @@
 <!-- Animated Pastel Rain Banner -->
 <img width="100%" src="https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/.github/assets/rain-banner.svg" alt="Freedom VPN Sub Banner" />
 
-<!-- Cyberpunk Typing Subtitle (Neon Green) -->
+<!-- Cyberpunk Typing Subtitle (Neon Cyan) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1500&pause=200&color=39FF14&background=000000&center=true&vCenter=true&width=900&lines=Free+%26+Open-Source+V2Ray+Subscription;Updated+Every+1-3+Days;Compatible+with+v2rayN+%26+More;MIT+Licensed+%7C+100%25+Free+Forever" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1500&pause=200&color=00F0FF&background=0D0221&center=true&vCenter=true&width=900&lines=Free+%26+Open-Source+V2Ray+Subscription;Updated+Every+1-3+Days;Compatible+with+v2rayN+%26+More;MIT+Licensed+%7C+100%25+Free+Forever" alt="Typing SVG" />
 </a>
 
 <!-- Pastel Badges -->
