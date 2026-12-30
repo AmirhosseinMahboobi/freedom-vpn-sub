@@ -23,10 +23,6 @@
 ---
 
 ## 📡 Subscription Link
-
-> ⚠️ **Important:** Copy the **Raw** link below.  
-> Do **not** use the GitHub `blob` page URL — it will not work in V2Ray clients.
-
 ```text
 https://raw.githubusercontent.com/AmirhosseinMahboobi/freedom-vpn-sub/main/sub.txt
 ```
